@@ -40,13 +40,13 @@ Philippines
 
 **Projects**
 
-[barbershop-queue-and-billing-system]([https://github.com/0vrc/vnvll](https://github.com/0vrc/Barbershop-Queue-and-Billing-System))
+[barbershop-queue-and-billing-system](https://github.com/0vrc/Barbershop-Queue-and-Billing-System)
 
 [vnvll](https://github.com/0vrc/vnvll)
 
 [crammer-app](https://github.com/0vrc/crammer-app)
 
-[BlockSmasher](https://github.com/0vrc/BlockSmasher) 
+[BlockSmasher](https://github.com/0vrc/BlockSmasher)
 
 <br/>
 
