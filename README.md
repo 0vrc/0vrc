@@ -42,7 +42,7 @@ Philippines
 
 [barbershop-queue-and-billing-system](https://github.com/0vrc/Barbershop-Queue-and-Billing-System)
 
-[vnvll](https://github.com/0vrc/vnvll)
+[L7-DDenialOfService](https://github.com/0vrc/vnvll)
 
 [crammer-app](https://github.com/0vrc/crammer-app)
 
