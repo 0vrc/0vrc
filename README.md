@@ -40,6 +40,8 @@ Philippines
 
 **Projects**
 
+[barbershop-queue-and-billing-system]([https://github.com/0vrc/vnvll](https://github.com/0vrc/Barbershop-Queue-and-Billing-System))
+
 [vnvll](https://github.com/0vrc/vnvll)
 
 [crammer-app](https://github.com/0vrc/crammer-app)
