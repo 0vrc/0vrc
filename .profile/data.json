@@ -1,7 +1,7 @@
 {
- "key": "8126e901",
+ "key": "b244c113",
  "stars": 3,
- "contributions": 104,
+ "contributions": 105,
  "repos": 13,
  "followers": 5,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 26,
+    "c": 27,
     "day": 18,
     "today": true
    },
@@ -149,16 +149,31 @@
  },
  "pins": [
   {
-   "name": "vnvll",
-   "url": "https://github.com/0vrc/vnvll",
-   "text": "skidding a skidded DDOS,  sarsa = Marshall Dave Añana @6godave3",
-   "fork": true,
+   "name": "Marit",
+   "url": "https://github.com/0vrc/Marit",
+   "text": "Offline world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
+   "fork": false,
    "stars": 0,
-   "language": "Python",
-   "topics": [
-    "ddos-tool",
-    "layer7-ddos"
-   ]
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Viro",
+   "url": "https://github.com/0vrc/Viro",
+   "text": "Windows optimization utility for gaming - boosts FPS, cuts input latency, and fine-tunes system performance.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Barbershop-Queue-and-Billing-System",
+   "url": "https://github.com/0vrc/Barbershop-Queue-and-Billing-System",
+   "text": "CPE261 Project",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
   },
   {
    "name": "crammer-app",
@@ -185,13 +200,16 @@
    ]
   },
   {
-   "name": "Barbershop-Queue-and-Billing-System",
-   "url": "https://github.com/0vrc/Barbershop-Queue-and-Billing-System",
-   "text": "",
-   "fork": false,
+   "name": "vnvll",
+   "url": "https://github.com/0vrc/vnvll",
+   "text": "skidding a skidded DDOS,  sarsa = Marshall Dave Añana @6godave3",
+   "fork": true,
    "stars": 0,
-   "language": "C#",
-   "topics": []
+   "language": "Python",
+   "topics": [
+    "ddos-tool",
+    "layer7-ddos"
+   ]
   }
  ],
  "all": [
@@ -211,7 +229,7 @@
   {
    "name": "Marit",
    "url": "https://github.com/0vrc/Marit",
-   "text": "",
+   "text": "Offline world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
    "fork": false,
    "stars": 0,
    "language": "Kotlin",
@@ -220,7 +238,7 @@
   {
    "name": "Viro",
    "url": "https://github.com/0vrc/Viro",
-   "text": "",
+   "text": "Windows optimization utility for gaming - boosts FPS, cuts input latency, and fine-tunes system performance.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -247,7 +265,7 @@
   {
    "name": "Barbershop-Queue-and-Billing-System",
    "url": "https://github.com/0vrc/Barbershop-Queue-and-Billing-System",
-   "text": "",
+   "text": "CPE261 Project",
    "fork": false,
    "stars": 0,
    "language": "C#",
