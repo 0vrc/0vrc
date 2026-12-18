@@ -158,7 +158,14 @@
       "Marit",
       "Viro"
     ],
-    "overrides": {},
+    "overrides": {
+      "Marit": {
+        "text": "Offline world map & time companion for seafarers and travelers: track your position and check local times worldwide."
+      },
+      "Viro": {
+        "text": "Windows optimization utility for gaming: boosts FPS, cuts input latency, and fine-tunes system performance."
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
