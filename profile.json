@@ -79,6 +79,10 @@
             "label": "Java"
           },
           {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
             "icon": "brand:javascript",
             "label": "JavaScript"
           },
