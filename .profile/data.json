@@ -1,0 +1,329 @@
+{
+ "key": "27758a35",
+ "stars": 3,
+ "contributions": 101,
+ "repos": 13,
+ "followers": 5,
+ "languages": [
+  [
+   "Rust",
+   539722
+  ],
+  [
+   "C#",
+   324042
+  ],
+  [
+   "TypeScript",
+   187846
+  ],
+  [
+   "JavaScript",
+   99854
+  ],
+  [
+   "Python",
+   77186
+  ],
+  [
+   "HTML",
+   39068
+  ],
+  [
+   "CSS",
+   32468
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 23,
+    "day": 18,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "vnvll",
+   "url": "https://github.com/0vrc/vnvll",
+   "text": "skidding a skidded DDOS,  sarsa = Marshall Dave Añana @6godave3",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ddos-tool",
+    "layer7-ddos"
+   ]
+  },
+  {
+   "name": "crammer-app",
+   "url": "https://github.com/0vrc/crammer-app",
+   "text": "ITE 399 project",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "school-app",
+    "school-project"
+   ]
+  },
+  {
+   "name": "BlockSmasher",
+   "url": "https://github.com/0vrc/BlockSmasher",
+   "text": "ITE260 project",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "pygame",
+    "pygame-library"
+   ]
+  },
+  {
+   "name": "Barbershop-Queue-and-Billing-System",
+   "url": "https://github.com/0vrc/Barbershop-Queue-and-Billing-System",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "fps-boost-fastflags",
+   "url": "https://github.com/0vrc/fps-boost-fastflags",
+   "text": "ROBLOX FASTFLAGS (ClientAppSettings)",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": [
+    "fastflags",
+    "json",
+    "roblox"
+   ]
+  },
+  {
+   "name": "Marit",
+   "url": "https://github.com/0vrc/Marit",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Viro",
+   "url": "https://github.com/0vrc/Viro",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "mari",
+   "url": "https://github.com/0vrc/mari",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "plugins",
+   "url": "https://github.com/0vrc/plugins",
+   "text": "Cursor plugin specification and official plugins",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Barbershop-Queue-and-Billing-System",
+   "url": "https://github.com/0vrc/Barbershop-Queue-and-Billing-System",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Math-Problem-Generator",
+   "url": "https://github.com/0vrc/Math-Problem-Generator",
+   "text": "JavaFX",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "0vrc",
+   "url": "https://github.com/0vrc/0vrc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "crammer-app",
+   "url": "https://github.com/0vrc/crammer-app",
+   "text": "ITE 399 project",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "school-app",
+    "school-project"
+   ]
+  },
+  {
+   "name": "BlockSmasher",
+   "url": "https://github.com/0vrc/BlockSmasher",
+   "text": "ITE260 project",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "pygame",
+    "pygame-library"
+   ]
+  },
+  {
+   "name": "vnvll",
+   "url": "https://github.com/0vrc/vnvll",
+   "text": "skidding a skidded DDOS,  sarsa = Marshall Dave Añana @6godave3",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ddos-tool",
+    "layer7-ddos"
+   ]
+  },
+  {
+   "name": "Universal-roblox-esp",
+   "url": "https://github.com/0vrc/Universal-roblox-esp",
+   "text": "Simple Roblox X-Ray ESP using Drawing API. Tracks players and renders a green bounding box (ESP) on their HumanoidRootPart for visibility through walls.",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "Universal-HitBoxExpander-HBE",
+   "url": "https://github.com/0vrc/Universal-HitBoxExpander-HBE",
+   "text": "This repository contains a script designed for Roblox games that enlarges a player's hitbox to a specified size for testing purposes or anti-cheat measures.",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  }
+ ]
+}
