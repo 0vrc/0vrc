@@ -1,7 +1,7 @@
 {
- "key": "ea6d1158",
+ "key": "8e665fcd",
  "stars": 5,
- "contributions": 148,
+ "contributions": 152,
  "repos": 13,
  "followers": 5,
  "languages": [
@@ -10,12 +10,12 @@
    579636
   ],
   [
-   "C#",
-   324042
+   "Kotlin",
+   336832
   ],
   [
-   "Kotlin",
-   303170
+   "C#",
+   324042
   ],
   [
    "TypeScript",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   111514
+   119724
   ],
   [
    "JavaScript",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 11,
     "day": 20,
     "today": true
    },
@@ -131,7 +131,7 @@
   {
    "name": "Marit",
    "url": "https://github.com/0vrc/Marit",
-   "text": "Offline world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
+   "text": "Offline capable world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
@@ -209,7 +209,7 @@
   {
    "name": "Marit",
    "url": "https://github.com/0vrc/Marit",
-   "text": "Offline world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
+   "text": "Offline capable world map & time companion for seafarers and travelers - track your position and check local times worldwide.",
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
