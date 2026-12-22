@@ -1,13 +1,13 @@
 {
- "key": "bbdb93f0",
+ "key": "2c94eda1",
  "stars": 5,
- "contributions": 172,
+ "contributions": 249,
  "repos": 14,
  "followers": 5,
  "languages": [
   [
    "Rust",
-   579636
+   703051
   ],
   [
    "Kotlin",
@@ -19,7 +19,7 @@
   ],
   [
    "TypeScript",
-   187891
+   276584
   ],
   [
    "Python",
@@ -27,11 +27,11 @@
   ],
   [
    "JavaScript",
-   99854
+   103687
   ],
   [
-   "HTML",
-   39068
+   "CSS",
+   45195
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 78,
     "day": 22,
     "today": true
    },
