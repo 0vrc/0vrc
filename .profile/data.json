@@ -1,8 +1,8 @@
 {
- "key": "b70a90c0",
+ "key": "22a44c6b",
  "stars": 5,
- "contributions": 249,
- "repos": 14,
+ "contributions": 251,
+ "repos": 15,
  "followers": 5,
  "languages": [
   [
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   45195
+   48801
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 78,
+    "c": 80,
     "day": 22,
     "today": false
    },
@@ -234,6 +234,15 @@
    "fork": false,
    "stars": 1,
    "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "discord-css",
+   "url": "https://github.com/0vrc/discord-css",
+   "text": "macOS-style glass QuickCSS for Discord (Vencord)",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
    "topics": []
   },
   {
