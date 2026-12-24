@@ -8,6 +8,8 @@
 
 <a href="https://github.com/0vrc/Marit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-marit-dark.svg"><img src="assets/project-marit-light.svg" width="49%" alt="Marit"></picture></a>&nbsp;<a href="https://github.com/0vrc/Viro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-viro-dark.svg"><img src="assets/project-viro-light.svg" width="49%" alt="Viro"></picture></a>
 
+<a href="https://github.com/0vrc/VuneStrap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vunestrap-dark.svg"><img src="assets/project-vunestrap-light.svg" width="49%" alt="VuneStrap"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

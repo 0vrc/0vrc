@@ -1,13 +1,13 @@
 {
- "key": "c6759da6",
+ "key": "daede723",
  "stars": 5,
- "contributions": 302,
- "repos": 16,
+ "contributions": 323,
+ "repos": 15,
  "followers": 5,
  "languages": [
   [
    "C#",
-   2365621
+   2390691
   ],
   [
    "Rust",
@@ -94,7 +94,7 @@
     "today": false
    },
    {
-    "c": 26,
+    "c": 23,
     "day": 17,
     "today": false
    },
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 44,
     "day": 24,
     "today": true
    },
@@ -268,15 +268,6 @@
    "name": "marit-privacy",
    "url": "https://github.com/0vrc/marit-privacy",
    "text": "Privacy policy for the Marit app",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "mari",
-   "url": "https://github.com/0vrc/mari",
-   "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
