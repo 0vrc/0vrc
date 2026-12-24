@@ -160,7 +160,8 @@
     "source": "manual",
     "repos": [
       "Marit",
-      "Viro"
+      "Viro",
+      "VuneStrap"
     ],
     "overrides": {
       "Marit": {
@@ -168,6 +169,9 @@
       },
       "Viro": {
         "text": "Windows optimization utility for gaming: boosts FPS, cuts input latency, and fine-tunes system performance."
+      },
+      "VuneStrap": {
+        "text": "Roblox bootstrapper for Windows with a calm, native settings app. Modified from Fishstrap."
       }
     },
     "empty": "No description yet.",
