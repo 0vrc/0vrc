@@ -36,15 +36,15 @@
     "items": [
       {
         "icon": "code",
-        "label": "I love building apps & utilities"
+        "label": "I love building and designing apps & utilities"
       },
       {
         "icon": "favorite",
-        "label": "Exploring Cybersecurity"
+        "label": "Making some Random things"
       },
       {
         "icon": "terminal",
-        "label": "Interested in CTFs"
+        "label": "Learning"
       }
     ]
   },
